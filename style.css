@@ -1,0 +1,259 @@
+
+/* ==================================
+   MAHALAKSHMI PORTFOLIO
+   LIGHT CREATIVE COLORFUL THEME
+   DESIGN ONLY - CONTENT UNCHANGED
+================================== */
+
+:root {
+    --bg: #f7f3ff;
+    --bg2: #fff0f7;
+    --card: rgba(255,255,255,0.88);
+    --line: rgba(139,92,246,0.22);
+    --cy: #38c8c1;
+    --cy2: #e34e87;
+    --tx: #28203b;
+    --mu: #716780;
+}
+
+/* MAIN BACKGROUND */
+body {
+    background:
+      radial-gradient(ellipse at 85% 10%,
+      rgba(244,114,182,0.20), transparent 35%),
+      radial-gradient(ellipse at 10% 35%,
+      rgba(167,139,250,0.22), transparent 35%),
+      linear-gradient(135deg,#f8f5ff,#fff1f7,#effaff);
+
+    color: var(--tx);
+}
+
+/* TOP NAVIGATION */
+nav {
+    background: rgba(255,255,255,0.85);
+    backdrop-filter: blur(18px);
+    border: 1px solid #e8d9ff;
+    box-shadow: 0 8px 30px rgba(113,56,200,0.10);
+}
+
+.brand {
+    color: #7138c8;
+    text-shadow: none;
+}
+
+.links a {
+    color: #554568;
+}
+
+.links a:hover {
+    color: #e34eaa;
+    text-shadow: none;
+}
+
+.nav-connect {
+    color: white;
+    background: linear-gradient(120deg,#8b5cf6,#e34eaa);
+    border: none;
+}
+
+/* HEADINGS */
+h2 {
+    color: #7138c8;
+    text-shadow: none;
+}
+
+h2::after {
+    background: linear-gradient(
+      90deg,#8b5cf6,#ec4899,transparent
+    );
+}
+
+h1 {
+    background: linear-gradient(
+      90deg,#7138c8,#e34eaa,#0891b2
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hi {
+    color: #d946a6;
+    text-shadow: none;
+}
+
+.role {
+    color: #8147bd;
+}
+
+.intro {
+    color: #716780;
+}
+
+/* HERO CONTENT CARD */
+#home > div:first-child {
+    background: rgba(255,255,255,0.68);
+    border: 1px solid #eadcff;
+    box-shadow: 0 15px 40px rgba(113,56,200,0.09);
+}
+
+/* PROFILE IMAGE */
+.frame {
+    border-color: #c084fc;
+    background: white;
+    box-shadow:
+      0 0 0 9px rgba(192,132,252,0.15),
+      0 15px 45px rgba(217,70,166,0.22);
+}
+
+@keyframes glow {
+    50% {
+      box-shadow:
+        0 0 0 13px rgba(192,132,252,0.20),
+        0 15px 55px rgba(217,70,166,0.30);
+    }
+}
+
+/* BUTTONS */
+.btn {
+    border-radius: 30px;
+    border-color: #a855f7;
+}
+
+.btn.p {
+    background: linear-gradient(
+      120deg,#8b5cf6,#d946a6
+    );
+    color: white;
+    border: none;
+    box-shadow: 0 8px 22px rgba(168,85,247,0.24);
+}
+
+.btn.s {
+    background: white;
+    color: #813fc0;
+    border: 1px solid #c084fc;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(217,70,166,0.25);
+}
+
+/* SKILL AND PROJECT CARDS */
+.card {
+    background: rgba(255,255,255,0.88);
+    border: 1px solid #eadcff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(113,56,200,0.08);
+}
+
+.card:hover {
+    border-color: #c084fc;
+    box-shadow: 0 16px 35px rgba(217,70,166,0.16);
+}
+
+.card p,
+.card li {
+    color: #716780;
+}
+
+/* TAGS */
+.tag {
+    color: #813fc0;
+    background: #f6edff;
+    border-color: #dfc7ff;
+}
+
+/* CERTIFICATE CARDS */
+.cert::before {
+    background: linear-gradient(
+      #8b5cf6,#e34eaa,#22b8cf
+    );
+}
+
+.cn {
+    color: #8b5cf6;
+}
+
+.ct small {
+    color: #81758f;
+}
+
+.go {
+    color: #813fc0;
+    border-color: #dfc7ff;
+}
+
+.cert:hover .go {
+    background: linear-gradient(
+      120deg,#8b5cf6,#e34eaa
+    );
+    color: white;
+}
+
+/* PROJECT ART */
+.proj-art {
+    background: linear-gradient(
+      135deg,#e9d5ff,#fbcfe8,#cffafe
+    );
+    border-color: #e5d4ff;
+}
+
+/* STATS */
+.stat {
+    border-bottom-color: #e8d9f5;
+}
+
+.stat span:first-child {
+    color: #81758f;
+}
+
+/* FOOTER */
+footer {
+    color: #716780;
+    background: rgba(255,255,255,0.45);
+    border-top-color: #eadcff;
+}
+
+/* DECORATIVE ANIMATIONS */
+.fi {
+    opacity: 0.25;
+}
+
+.runner {
+    opacity: 0.30;
+}
+
+.traffic-lane {
+    opacity: 0.12;
+    background: repeating-linear-gradient(
+      90deg,#d946aa 0 34px,transparent 34px 58px
+    );
+}
+
+/* RESUME ROBOT */
+.robot-hint {
+    background: white;
+    color: #554568;
+    border-color: #a855f7;
+}
+
+.robot-hint b {
+    color: #8b5cf6;
+}
+
+/* TEXT SELECTION */
+::selection {
+    background: #d8b4fe;
+    color: #3b0764;
+}
+
+/* MOBILE DESIGN */
+@media(max-width:800px) {
+    #home > div:first-child {
+        background: rgba(255,255,255,0.80);
+    }
+}
+
+/* END OF DESIGN UPDATE */
